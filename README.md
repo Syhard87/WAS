@@ -1,4 +1,4 @@
-[# WAS](https://cloudcraft-lab.online/)
+https://cloudcraft-lab.online/
 https://cours.static.ia86.cc/
 
 
